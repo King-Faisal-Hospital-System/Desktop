@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+.button {
+  background: #153F45;
+  border-radius: 1px;
+}
+
+.input {
+  background: #153F450D;
+}
+
+.bg-primary {
+  background: #153F450D;
+}
+
+.text-primary {
+  color: #153F45;
+}
+
+body {
+  background-color: #ECE6E6;
+}
